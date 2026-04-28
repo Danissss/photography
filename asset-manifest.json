@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/photography/static/css/main.3596dd1b.css",
+    "main.js": "/photography/static/js/main.93e1039e.js",
+    "static/js/488.07cc30af.chunk.js": "/photography/static/js/488.07cc30af.chunk.js",
+    "index.html": "/photography/index.html",
+    "main.3596dd1b.css.map": "/photography/static/css/main.3596dd1b.css.map",
+    "main.93e1039e.js.map": "/photography/static/js/main.93e1039e.js.map",
+    "488.07cc30af.chunk.js.map": "/photography/static/js/488.07cc30af.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3596dd1b.css",
+    "static/js/main.93e1039e.js"
+  ]
+}
